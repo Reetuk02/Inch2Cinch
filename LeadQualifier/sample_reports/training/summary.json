@@ -1,0 +1,238 @@
+{
+  "total_processed": 29,
+  "qualified_count": 3,
+  "review_count": 9,
+  "rejected_count": 17,
+  "qualified_pct": 10.34,
+  "evaluation_date": "2026-10-31",
+  "outreach_mode": "template",
+  "llm_batches": 1,
+  "llm_messages": 0,
+  "fallback_messages": 3,
+  "outreach_batch_failures": 0,
+  "common_rejection_reasons": [
+    [
+      "Reasoning:\n  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points\n  - Last interaction 1015 days ago (historical): 1/10; 30% weight contributes +0.30 points\n  - Company size (8) fits assumed micro segment: 2/10; 20% weight contributes +0.40 points\n  - Industry (SaaS) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: stale_interaction\n  - Total: 3.70/10, priority LOW (applicable threshold 7/10)\n  - Decision: REJECTED \u2014 Score below configured low-priority cutoff 5/10\n  - Recommended action: exclude_from_outreach",
+      1
+    ],
+    [
+      "Reasoning:\n  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points\n  - Last interaction 1065 days ago (historical): 1/10; 30% weight contributes +0.30 points\n  - Company size (5000) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points\n  - Industry (Finance) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: stale_interaction\n  - Total: 3.10/10, priority LOW (applicable threshold 7/10)\n  - Decision: REJECTED \u2014 Score below configured low-priority cutoff 5/10\n  - Recommended action: exclude_from_outreach",
+      1
+    ],
+    [
+      "Reasoning:\n  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points\n  - Last interaction 1017 days ago (historical): 1/10; 30% weight contributes +0.30 points\n  - Company size (3) fits assumed micro segment: 2/10; 20% weight contributes +0.40 points\n  - Industry (SaaS) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: stale_interaction\n  - Total: 4.70/10, priority LOW (applicable threshold 7/10)\n  - Decision: REJECTED \u2014 Score below configured low-priority cutoff 5/10\n  - Recommended action: exclude_from_outreach",
+      1
+    ],
+    [
+      "Reasoning:\n  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points\n  - Last interaction 1023 days ago (historical): 1/10; 30% weight contributes +0.30 points\n  - Company size (1200) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points\n  - Industry (Healthcare) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: stale_interaction\n  - Total: 4.10/10, priority LOW (applicable threshold 7/10)\n  - Decision: REJECTED \u2014 Score below configured low-priority cutoff 5/10\n  - Recommended action: exclude_from_outreach",
+      1
+    ],
+    [
+      "Reasoning:\n  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points\n  - Last interaction 1122 days ago (very_old): 0/10; 30% weight contributes +0.00 points\n  - Company size (450) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points\n  - Industry (Manufacturing) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: stale_interaction\n  - Total: 3.60/10, priority LOW (applicable threshold 7/10)\n  - Decision: REJECTED \u2014 Score below configured low-priority cutoff 5/10\n  - Recommended action: exclude_from_outreach",
+      1
+    ]
+  ],
+  "validation_flag_counts": {
+    "historical_interest_not_current_intent": 3,
+    "stale_interaction": 26
+  },
+  "rubric": {
+    "source_weight": 0.5,
+    "recency_weight": 0.3,
+    "company_size_weight": 0.2,
+    "company_size_bands": [
+      {
+        "max_employees": 10,
+        "score_10": 2,
+        "category": "micro"
+      },
+      {
+        "max_employees": 50,
+        "score_10": 10,
+        "category": "small_business"
+      },
+      {
+        "max_employees": 200,
+        "score_10": 10,
+        "category": "smb"
+      },
+      {
+        "max_employees": 500,
+        "score_10": 8,
+        "category": "upper_smb"
+      },
+      {
+        "max_employees": 5000,
+        "score_10": 4,
+        "category": "midmarket"
+      },
+      {
+        "max_employees": null,
+        "score_10": 2,
+        "category": "enterprise"
+      }
+    ],
+    "qualification_threshold_10": 7.0,
+    "review_floor_10": 5.0,
+    "max_qualification_age_days": 240,
+    "recency_day_bands": [
+      {
+        "max_days": 30,
+        "score_10": 10,
+        "category": "very_recent"
+      },
+      {
+        "max_days": 90,
+        "score_10": 8,
+        "category": "recent"
+      },
+      {
+        "max_days": 180,
+        "score_10": 6,
+        "category": "moderately_recent"
+      },
+      {
+        "max_days": 240,
+        "score_10": 4,
+        "category": "less_recent"
+      },
+      {
+        "max_days": 365,
+        "score_10": 3,
+        "category": "old"
+      },
+      {
+        "max_days": 730,
+        "score_10": 2,
+        "category": "older"
+      },
+      {
+        "max_days": 1095,
+        "score_10": 1,
+        "category": "historical"
+      },
+      {
+        "max_days": null,
+        "score_10": 0,
+        "category": "very_old"
+      }
+    ],
+    "age_action_thresholds_10": {
+      "old": 7.5,
+      "older": 7.5,
+      "historical": 7.0,
+      "very_old": 7.0
+    }
+  },
+  "message_source_counts": {
+    "template": 3,
+    "none": 26
+  },
+  "flagged_lead_ids": [
+    "L00001",
+    "L00002",
+    "L00003",
+    "L00004",
+    "L00005",
+    "L00006",
+    "L00007",
+    "L00008",
+    "L00009",
+    "L00010",
+    "L00011",
+    "L00012",
+    "L00013",
+    "L00014",
+    "L00015",
+    "L00016",
+    "L00017",
+    "L00018",
+    "L00019",
+    "L00020",
+    "L00021",
+    "L00022",
+    "L00023",
+    "L00024",
+    "L00025",
+    "L00026",
+    "L00027",
+    "L00028",
+    "L00029"
+  ],
+  "disqualified_lead_ids": [
+    "L00002",
+    "L00003",
+    "L00004",
+    "L00006",
+    "L00007",
+    "L00008",
+    "L00009",
+    "L00011",
+    "L00013",
+    "L00016",
+    "L00017",
+    "L00018",
+    "L00022",
+    "L00023",
+    "L00024",
+    "L00027",
+    "L00029"
+  ],
+  "sample_decisions": [
+    {
+      "lead_id": "L00001",
+      "decision": "qualified",
+      "score_10": 7.3,
+      "reasoning": "Reasoning:\n  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points\n  - Last interaction 1020 days ago (historical): 1/10; 30% weight contributes +0.30 points\n  - Company size (50) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points\n  - Industry (SaaS) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: historical_interest_not_current_intent\n  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)\n  - Decision: QUALIFIED \u2014 Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified\n  - Recommended action: prepare_reengagement_draft_for_human_approval"
+    },
+    {
+      "lead_id": "L00002",
+      "decision": "rejected",
+      "score_10": 3.7,
+      "reasoning": "Reasoning:\n  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points\n  - Last interaction 1015 days ago (historical): 1/10; 30% weight contributes +0.30 points\n  - Company size (8) fits assumed micro segment: 2/10; 20% weight contributes +0.40 points\n  - Industry (SaaS) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: stale_interaction\n  - Total: 3.70/10, priority LOW (applicable threshold 7/10)\n  - Decision: REJECTED \u2014 Score below configured low-priority cutoff 5/10\n  - Recommended action: exclude_from_outreach"
+    },
+    {
+      "lead_id": "L00003",
+      "decision": "rejected",
+      "score_10": 3.1,
+      "reasoning": "Reasoning:\n  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points\n  - Last interaction 1065 days ago (historical): 1/10; 30% weight contributes +0.30 points\n  - Company size (5000) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points\n  - Industry (Finance) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: stale_interaction\n  - Total: 3.10/10, priority LOW (applicable threshold 7/10)\n  - Decision: REJECTED \u2014 Score below configured low-priority cutoff 5/10\n  - Recommended action: exclude_from_outreach"
+    },
+    {
+      "lead_id": "L00001",
+      "decision": "qualified",
+      "score_10": 7.3,
+      "reasoning": "Reasoning:\n  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points\n  - Last interaction 1020 days ago (historical): 1/10; 30% weight contributes +0.30 points\n  - Company size (50) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points\n  - Industry (SaaS) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: historical_interest_not_current_intent\n  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)\n  - Decision: QUALIFIED \u2014 Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified\n  - Recommended action: prepare_reengagement_draft_for_human_approval"
+    },
+    {
+      "lead_id": "L00002",
+      "decision": "rejected",
+      "score_10": 3.7,
+      "reasoning": "Reasoning:\n  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points\n  - Last interaction 1015 days ago (historical): 1/10; 30% weight contributes +0.30 points\n  - Company size (8) fits assumed micro segment: 2/10; 20% weight contributes +0.40 points\n  - Industry (SaaS) is informational; +0 points\n  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval\n  - Flags: stale_interaction\n  - Total: 3.70/10, priority LOW (applicable threshold 7/10)\n  - Decision: REJECTED \u2014 Score below configured low-priority cutoff 5/10\n  - Recommended action: exclude_from_outreach"
+    }
+  ],
+  "sample_outreach_messages": [
+    {
+      "lead_id": "L00001",
+      "message": "Hi Alice Chen, We connected previously, and I wanted to check whether this is still relevant. I wanted to share how Lead Intelligence Demo might be relevant to your team at CloudScale AI. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?\n\nBest, Your Name",
+      "source": "template"
+    },
+    {
+      "lead_id": "L00005",
+      "message": "Hi Emma Thompson, We connected previously, and I wanted to check whether this is still relevant. I am reaching out to introduce Lead Intelligence Demo to your team at RetailWorks Solutions. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?\n\nRegards, Your Name",
+      "source": "template"
+    },
+    {
+      "lead_id": "L00010",
+      "message": "Hi Jack White, We connected previously, and I wanted to check whether this is still relevant. Would you be interested in exploring whether Lead Intelligence Demo is useful for your team at Digital Marketing Agency? This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?\n\nThanks, Your Name",
+      "source": "template"
+    }
+  ],
+  "limitations": [
+    "Three scored factors: source, recency, and company size. Industry is informational.",
+    "Size-fit ranges, weights, and thresholds are assumed ICP hypotheses without conversion outcomes.",
+    "No contact coordinates in input; messages are drafts, not sent.",
+    "No automatic email/Teams alerting; inspect logs and exit status.",
+    "Below the configured low-score cutoff leads are rejected; middle-band leads require review.",
+    "Historical qualified means re-engagement draft candidate, not current sales readiness."
+  ]
+}

@@ -1,0 +1,31 @@
+name,company,company_size,industry,source,last_interaction_date
+Synthetic Person 1,Synthetic Company 1,15,SaaS,Inbound demo request,2026-10-28
+Synthetic Person 2,Synthetic Company 2,120,Healthcare,Referral,2026-10-09
+Synthetic Person 3,Synthetic Company 3,550,Manufacturing,Sales call,2026-09-17
+Synthetic Person 4,Synthetic Company 4,1200,Financial Services,LinkedIn outreach,2026-07-28
+Synthetic Person 5,Synthetic Company 5,15,Retail,Webinar attendee,2026-07-03
+Synthetic Person 6,Synthetic Company 6,120,Education,Content download,2026-04-24
+Synthetic Person 7,Synthetic Company 7,550,SaaS,Inbound demo request,2026-02-18
+Synthetic Person 8,Synthetic Company 8,1200,Healthcare,Referral,2026-10-28
+Synthetic Person 9,Synthetic Company 9,15,Manufacturing,Sales call,2026-10-09
+Synthetic Person 10,Synthetic Company 10,120,Financial Services,LinkedIn outreach,2026-09-17
+Synthetic Person 11,Synthetic Company 11,550,Retail,Webinar attendee,2026-07-28
+Synthetic Person 12,,1200,Education,Content download,2026-07-03
+Synthetic Person 13,Synthetic Company 13,15,SaaS,Inbound demo request,2026-04-24
+Synthetic Person 14,Synthetic Company 14,120,Healthcare,Referral,2026-02-18
+Synthetic Person 15,Synthetic Company 15,550,Manufacturing,Sales call,2026-10-28
+Synthetic Person 16,Synthetic Company 16,1200,Financial Services,,2026-10-09
+Synthetic Person 17,Synthetic Company 17,15,Retail,Webinar attendee,2026-09-17
+Synthetic Person 18,Synthetic Company 18,120,Education,Content download,2026-07-28
+Synthetic Person 19,Synthetic Company 19,550,SaaS,Inbound demo request,2026-07-03
+Synthetic Person 20,Synthetic Company 20,1200,Healthcare,Referral,
+Synthetic Person 21,Synthetic Company 21,15,Manufacturing,Sales call,2026-02-18
+Synthetic Person 22,Synthetic Company 22,120,Financial Services,LinkedIn outreach,2026-10-28
+Synthetic Person 23,Synthetic Company 23,550,Retail,Webinar attendee,2026-10-09
+Synthetic Person 24,Synthetic Company 24,1200,Education,Content download,2026-09-17
+Synthetic Person 25,Synthetic Company 25,15,SaaS,Inbound demo request,2026-07-28
+Synthetic Person 26,Synthetic Company 26,120,Healthcare,Referral,2026-07-03
+Synthetic Person 27,Synthetic Company 27,550,Manufacturing,Sales call,2026-04-24
+Synthetic Person 28,Synthetic Company 28,1200,Financial Services,LinkedIn outreach,2026-02-18
+Synthetic Person 29,Synthetic Company 29,15,Retail,Webinar attendee,2026-10-28
+Synthetic Person 30,Synthetic Company 30,120,Education,Content download,2026-10-09

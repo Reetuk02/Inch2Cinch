@@ -1,0 +1,1025 @@
+﻿record_id,lead_id,name,company,company_size,industry,source,last_interaction_date,normalized_source,days_since_interaction,recency_period,source_score_5,recency_score_5,source_score_10,recency_score_10,company_size_score_10,company_size_segment,score_10,weighted_data_completeness_pct,possible_full_score_min_10,possible_full_score_max_10,decision,priority,reasoning,recommended_action,review_priority,decision_flags,validation_flags,exclusion_reasons,priority_rank,outreach_message,outreach_source,outreach_error,outreach_status
+R00001-307aec7f95,L00001,Alice Chen,CloudScale AI,50,SaaS,Inbound demo request,2024-01-15,Inbound demo request,1020,historical,5,0.5,10,1,10,small_business,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1020 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (50) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (SaaS) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,1,"Hi Alice Chen, We connected previously, and I wanted to check whether this is still relevant. I wanted to share how Lead Intelligence Demo might be relevant to your team at CloudScale AI. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Best, Your Name",template,,draft_requires_human_approval
+R00002-4c7408da1c,L00002,Bob Rodriguez,TechVentures Inc,8,SaaS,LinkedIn outreach,2024-01-20,LinkedIn outreach,1015,historical,3,0.5,6,1,2,micro,3.7,100.0,3.7,3.7,rejected,LOW,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1015 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (8) fits assumed micro segment: 2/10; 20% weight contributes +0.40 points
+  - Industry (SaaS) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.70/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00003-74c13cf673,L00003,Carol Singh,National Bank Corp,5000,Finance,Content download,2023-12-01,Content download,1065,historical,2,0.5,4,1,4,midmarket,3.1,100.0,3.1,3.1,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1065 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (5000) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Finance) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00004-4d17d8ba89,L00004,David Moore,StartupXYZ,3,SaaS,Referral,2024-01-18,Referral,1017,historical,4,0.5,8,1,2,micro,4.7,100.0,4.7,4.7,rejected,LOW,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1017 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (3) fits assumed micro segment: 2/10; 20% weight contributes +0.40 points
+  - Industry (SaaS) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.70/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00005-8c12171b64,L00005,Emma Thompson,RetailWorks Solutions,200,Retail,Inbound demo request,2023-11-10,Inbound demo request,1086,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1086 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (200) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Retail) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,2,"Hi Emma Thompson, We connected previously, and I wanted to check whether this is still relevant. I am reaching out to introduce Lead Intelligence Demo to your team at RetailWorks Solutions. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Regards, Your Name",template,,draft_requires_human_approval
+R00006-1441991c48,L00006,Frank Liu,Healthcare Systems Ltd,1200,Healthcare,Sales call,2024-01-12,Sales call,1023,historical,3,0.5,6,1,4,midmarket,4.1,100.0,4.1,4.1,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1023 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (1200) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Healthcare) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00007-647f8de9f1,L00007,Grace Lee,Manufacturing Co,450,Manufacturing,Webinar attendee,2023-10-05,Webinar attendee,1122,very_old,2,0.0,4,0,8,upper_smb,3.6,100.0,3.6,3.6,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1122 days ago (very_old): 0/10; 30% weight contributes +0.00 points
+  - Company size (450) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Manufacturing) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.60/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00008-87bd66237d,L00008,Henry Park,EdTech Innovations,75,EdTech,Content download,2024-01-14,Content download,1021,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1021 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (75) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (EdTech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00009-3d7ced2f0b,L00009,Iris Patel,Logistics Global,800,Logistics,LinkedIn outreach,2023-09-20,LinkedIn outreach,1137,very_old,3,0.0,6,0,4,midmarket,3.8,100.0,3.8,3.8,rejected,LOW,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1137 days ago (very_old): 0/10; 30% weight contributes +0.00 points
+  - Company size (800) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Logistics) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.80/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00010-c85a4b4682,L00010,Jack White,Digital Marketing Agency,120,Marketing,Inbound demo request,2024-01-19,Inbound demo request,1016,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1016 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (120) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Marketing) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,3,"Hi Jack White, We connected previously, and I wanted to check whether this is still relevant. Would you be interested in exploring whether Lead Intelligence Demo is useful for your team at Digital Marketing Agency? This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Thanks, Your Name",template,,draft_requires_human_approval
+R00011-2b8346bbc5,L00011,Karen Miller,InsurancePro,600,Insurance,Sales call,2023-12-15,Sales call,1051,historical,3,0.5,6,1,4,midmarket,4.1,100.0,4.1,4.1,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1051 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (600) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Insurance) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00012-5fb595b142,L00012,Leon Chen,FinTech Startup,25,FinTech,Referral,2024-01-17,Referral,1018,historical,4,0.5,8,1,10,small_business,6.3,100.0,6.3,6.3,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1018 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (25) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (FinTech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00013-45475d4cb0,L00013,Maya Desai,Agricultural Tech,45,Agriculture,Content download,2024-01-16,Content download,1019,historical,2,0.5,4,1,10,small_business,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1019 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (45) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Agriculture) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00014-04d4c11760,L00014,Nathan Brooks,Enterprise Solutions Corp,3500,Software,Inbound demo request,2024-01-13,Inbound demo request,1022,historical,5,0.5,10,1,4,midmarket,6.1,100.0,6.1,6.1,review,MEDIUM,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1022 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (3500) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Software) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.10/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00015-4493e4cd8b,L00015,Olivia Garcia,Local Restaurant Group,12,Hospitality,LinkedIn outreach,2023-08-30,LinkedIn outreach,1158,very_old,3,0.0,6,0,10,small_business,5.0,100.0,5.0,5.0,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1158 days ago (very_old): 0/10; 30% weight contributes +0.00 points
+  - Company size (12) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Hospitality) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.00/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00016-baf76e7cdd,L00016,Pamela White,Pharma Research Inc,2200,Pharmaceuticals,Sales call,2023-11-25,Sales call,1071,historical,3,0.5,6,1,4,midmarket,4.1,100.0,4.1,4.1,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1071 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (2200) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Pharmaceuticals) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00017-77d5621119,L00017,Quinn Matthews,Consulting Firm,180,Consulting,Webinar attendee,2024-01-11,Webinar attendee,1024,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1024 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (180) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Consulting) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00018-d19c95be54,L00018,Rachel Kim,Government Agency,800,Government,Content download,2023-12-10,Content download,1056,historical,2,0.5,4,1,4,midmarket,3.1,100.0,3.1,3.1,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1056 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (800) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Government) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00019-c098149e40,L00019,Samuel Lee,Cybersecurity Startup,60,Cybersecurity,Referral,2024-01-09,Referral,1026,historical,4,0.5,8,1,10,smb,6.3,100.0,6.3,6.3,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1026 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (60) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Cybersecurity) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00020-12115c1c33,L00020,Tina Patel,Energy Solutions,900,Energy,Inbound demo request,2023-10-18,Inbound demo request,1109,very_old,5,0.0,10,0,4,midmarket,5.8,100.0,5.8,5.8,review,MEDIUM,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1109 days ago (very_old): 0/10; 30% weight contributes +0.00 points
+  - Company size (900) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Energy) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.80/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00021-25b40d7bba,L00021,Uma Singh,Event Planning Co,35,Events,LinkedIn outreach,2024-01-08,LinkedIn outreach,1027,historical,3,0.5,6,1,10,small_business,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1027 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (35) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Events) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00022-44b0f40e89,L00022,Victor Moore,Real Estate Platform,250,Real Estate,Sales call,2024-01-06,Sales call,1029,historical,3,0.5,6,1,8,upper_smb,4.9,100.0,4.9,4.9,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1029 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (250) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Real Estate) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00023-f91cbb049d,L00023,Wendy Zhang,Fashion Brand,400,Retail,Content download,2024-01-05,Content download,1030,historical,2,0.5,4,1,8,upper_smb,3.9,100.0,3.9,3.9,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1030 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (400) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Retail) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00024-60f881782c,L00024,Xavier Lopez,Data Analytics Firm,110,Analytics,Webinar attendee,2023-12-22,Webinar attendee,1044,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1044 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (110) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Analytics) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00025-b48b5e3942,L00025,Yuki Tanaka,Travel Technology,55,Travel,Referral,2024-01-04,Referral,1031,historical,4,0.5,8,1,10,smb,6.3,100.0,6.3,6.3,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1031 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (55) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Travel) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00026-7a7b202d11,L00026,Zara Hassan,Education Institution,600,Education,Inbound demo request,2023-12-05,Inbound demo request,1061,historical,5,0.5,10,1,4,midmarket,6.1,100.0,6.1,6.1,review,MEDIUM,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1061 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (600) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Education) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.10/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00027-7e9cc04355,L00027,Aaron Benjamin,Supply Chain Co,320,Supply Chain,LinkedIn outreach,2024-01-02,LinkedIn outreach,1033,historical,3,0.5,6,1,8,upper_smb,4.9,100.0,4.9,4.9,rejected,LOW,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1033 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (320) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Supply Chain) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00028-5742b90347,L00028,Bella Cross,Legal Services Firm,90,Legal,Sales call,2023-11-30,Sales call,1066,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1066 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (90) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Legal) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00029-bc3bb42304,L00029,Cassandra Jones,Media & Entertainment,150,Media,Content download,2024-01-01,Content download,1034,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1034 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (150) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Media) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00030-d993b6e968,L00030,Derek Johnson,Cloud Infrastructure,200,SaaS,Inbound demo request,2024-01-19,Inbound demo request,1016,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1016 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (200) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (SaaS) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,4,"Hi Derek Johnson, We connected previously, and I wanted to check whether this is still relevant. I wanted to share how Lead Intelligence Demo might be relevant to your team at Cloud Infrastructure. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Best, Your Name",template,,draft_requires_human_approval
+R00031-47b3f890c8,L00031,Ethan Smith,Mobile Development,40,Software,LinkedIn outreach,2024-01-17,LinkedIn outreach,1018,historical,3,0.5,6,1,10,small_business,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1018 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (40) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Software) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00032-da480e64d8,L00032,Fiona Murphy,Telecommunications,2500,Telecom,Sales call,2023-11-15,Sales call,1081,historical,3,0.5,6,1,4,midmarket,4.1,100.0,4.1,4.1,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1081 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (2500) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Telecom) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00033-32c6323427,L00033,Gabriella Torres,Beauty & Cosmetics,120,Consumer,Webinar attendee,2024-01-14,Webinar attendee,1021,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1021 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (120) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Consumer) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00034-5be4ec6462,L00034,Hassan Khalil,Oil & Gas Corp,8000,Energy,Content download,2023-09-01,Content download,1156,very_old,2,0.0,4,0,2,enterprise,2.4,100.0,2.4,2.4,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1156 days ago (very_old): 0/10; 30% weight contributes +0.00 points
+  - Company size (8000) fits assumed enterprise segment: 2/10; 20% weight contributes +0.40 points
+  - Industry (Energy) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 2.40/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00035-cb23ee72cc,L00035,Isabella Romano,Luxury Hotels,350,Hospitality,Referral,2024-01-16,Referral,1019,historical,4,0.5,8,1,8,upper_smb,5.9,100.0,5.9,5.9,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1019 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (350) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Hospitality) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.90/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00036-5c1bae0bd3,L00036,James Wilson,Property Management,180,Real Estate,Inbound demo request,2024-01-18,Inbound demo request,1017,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1017 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (180) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Real Estate) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,5,"Hi James Wilson, We connected previously, and I wanted to check whether this is still relevant. I am reaching out to introduce Lead Intelligence Demo to your team at Property Management. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Regards, Your Name",template,,draft_requires_human_approval
+R00037-161f37b453,L00037,Katherine Lee,Artificial Intelligence Lab,65,AI/ML,LinkedIn outreach,2024-01-13,LinkedIn outreach,1022,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1022 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (65) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (AI/ML) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00038-5fa7f954f4,L00038,Liam O'Connor,Venture Capital Fund,40,Finance,Sales call,2024-01-10,Sales call,1025,historical,3,0.5,6,1,10,small_business,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1025 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (40) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Finance) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00039-21fbcd1610,L00039,Mona Patel,Blockchain Startup,22,Cryptocurrency,Referral,2024-01-15,Referral,1020,historical,4,0.5,8,1,10,small_business,6.3,100.0,6.3,6.3,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1020 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (22) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Cryptocurrency) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00040-0302111b7d,L00040,Nicholas Anderson,Sports Management,85,Sports,Content download,2023-12-20,Content download,1046,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1046 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (85) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Sports) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00041-1f7d925516,L00041,Olivia Martinez,Renewable Energy Corp,600,Energy,Inbound demo request,2024-01-12,Inbound demo request,1023,historical,5,0.5,10,1,4,midmarket,6.1,100.0,6.1,6.1,review,MEDIUM,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1023 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (600) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Energy) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.10/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00042-d134dea5b2,L00042,Patricia Brown,Biotechnology Research,250,Biotech,LinkedIn outreach,2024-01-09,LinkedIn outreach,1026,historical,3,0.5,6,1,8,upper_smb,4.9,100.0,4.9,4.9,rejected,LOW,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1026 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (250) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Biotech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00043-762305e7fa,L00043,Quincy Adams,Streaming Service,3000,Media,Sales call,2023-10-30,Sales call,1097,very_old,3,0.0,6,0,4,midmarket,3.8,100.0,3.8,3.8,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1097 days ago (very_old): 0/10; 30% weight contributes +0.00 points
+  - Company size (3000) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Media) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.80/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00044-cc173bb809,L00044,Rebecca Green,Waste Management,1100,Environmental,Webinar attendee,2024-01-08,Webinar attendee,1027,historical,2,0.5,4,1,4,midmarket,3.1,100.0,3.1,3.1,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1027 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (1100) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Environmental) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00045-c289e1bd5b,L00045,Steven Chen,Robotics Company,75,Manufacturing,Referral,2024-01-07,Referral,1028,historical,4,0.5,8,1,10,smb,6.3,100.0,6.3,6.3,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1028 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (75) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Manufacturing) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00046-3c5a44dae3,L00046,Sophia Moretti,Wine Distribution,95,Retail,Inbound demo request,2024-01-11,Inbound demo request,1024,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1024 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (95) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Retail) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,6,"Hi Sophia Moretti, We connected previously, and I wanted to check whether this is still relevant. Would you be interested in exploring whether Lead Intelligence Demo is useful for your team at Wine Distribution? This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Thanks, Your Name",template,,draft_requires_human_approval
+R00047-820b9b05d8,L00047,Theo Papadopoulos,Construction Tech,150,Construction,Content download,2024-01-06,Content download,1029,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1029 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (150) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Construction) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00048-e7bfaea19a,L00048,Ursula Hoffmann,Insurance Tech,130,InsurTech,LinkedIn outreach,2024-01-05,LinkedIn outreach,1030,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1030 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (130) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (InsurTech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00049-e1b34b7e8d,L00049,Victoria Summers,Transportation Logistics,550,Logistics,Sales call,2023-12-28,Sales call,1038,historical,3,0.5,6,1,4,midmarket,4.1,100.0,4.1,4.1,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1038 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (550) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Logistics) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00050-1ac1601176,L00050,William Knight,Pharmaceutical Distribution,400,Healthcare,Referral,2024-01-04,Referral,1031,historical,4,0.5,8,1,8,upper_smb,5.9,100.0,5.9,5.9,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1031 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (400) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Healthcare) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.90/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00051-165f44d7f3,L00051,Xander Brooks,Virtual Reality Studios,45,Entertainment,Inbound demo request,2024-01-03,Inbound demo request,1032,historical,5,0.5,10,1,10,small_business,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1032 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (45) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Entertainment) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,7,"Hi Xander Brooks, We connected previously, and I wanted to check whether this is still relevant. I wanted to share how Lead Intelligence Demo might be relevant to your team at Virtual Reality Studios. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Best, Your Name",template,,draft_requires_human_approval
+R00052-9a3144f49a,L00052,Yasmine Aziz,Pet Care Services,28,Consumer Services,LinkedIn outreach,2024-01-02,LinkedIn outreach,1033,historical,3,0.5,6,1,10,small_business,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1033 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (28) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Consumer Services) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00053-d9894f74eb,L00053,Zachary Pierce,Office Furniture,175,Retail,Webinar attendee,2023-12-18,Webinar attendee,1048,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1048 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (175) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Retail) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00054-3e0174b663,L00054,Amelia Davis,Cybersecurity Consulting,95,Cybersecurity,Sales call,2024-01-20,Sales call,1015,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1015 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (95) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Cybersecurity) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00055-1e633cee10,L00055,Bradley Foster,Cloud Storage,800,SaaS,Content download,2024-01-19,Content download,1016,historical,2,0.5,4,1,4,midmarket,3.1,100.0,3.1,3.1,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1016 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (800) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (SaaS) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00056-90073bcca6,L00056,Chloe Mitchell,Supply Chain Analytics,60,Software,Referral,2024-01-18,Referral,1017,historical,4,0.5,8,1,10,smb,6.3,100.0,6.3,6.3,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1017 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (60) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Software) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00057-d26091324c,L00057,Dominic Wheeler,Payment Processing,500,FinTech,Inbound demo request,2024-01-17,Inbound demo request,1018,historical,5,0.5,10,1,8,upper_smb,6.9,100.0,6.9,6.9,review,MEDIUM,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1018 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (500) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (FinTech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.90/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00058-22cfc61322,L00058,Evelyn Richardson,Human Resources Tech,70,HR Tech,LinkedIn outreach,2024-01-16,LinkedIn outreach,1019,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1019 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (70) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (HR Tech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00059-c7dace891f,L00059,Franklin Hayes,Accounting Software,220,Software,Sales call,2024-01-15,Sales call,1020,historical,3,0.5,6,1,8,upper_smb,4.9,100.0,4.9,4.9,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1020 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (220) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Software) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00060-705be0298a,L00060,Gina Reeves,E-commerce Platform,140,SaaS,Webinar attendee,2024-01-14,Webinar attendee,1021,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1021 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (140) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (SaaS) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00061-0d99d88199,L00061,Harrison Scott,Commercial Real Estate,900,Real Estate,Content download,2024-01-13,Content download,1022,historical,2,0.5,4,1,4,midmarket,3.1,100.0,3.1,3.1,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1022 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (900) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Real Estate) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.10/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00062-56a5d46e37,L00062,Iris Wagner,Telecommunications Equipment,2000,Telecom,Referral,2024-01-12,Referral,1023,historical,4,0.5,8,1,4,midmarket,5.1,100.0,5.1,5.1,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1023 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (2000) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Telecom) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.10/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00063-815efa6d5e,L00063,Jerome Long,Logistics Optimization,85,Software,Inbound demo request,2024-01-11,Inbound demo request,1024,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1024 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (85) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Software) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,8,"Hi Jerome Long, We connected previously, and I wanted to check whether this is still relevant. I am reaching out to introduce Lead Intelligence Demo to your team at Logistics Optimization. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Regards, Your Name",template,,draft_requires_human_approval
+R00064-4ec5aa5078,L00064,Kennedy Owens,Environmental Monitoring,55,Climate Tech,LinkedIn outreach,2024-01-10,LinkedIn outreach,1025,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1025 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (55) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Climate Tech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00065-03ee56f3c8,L00065,Lauren Blake,Medical Devices,450,Healthcare,Sales call,2024-01-09,Sales call,1026,historical,3,0.5,6,1,8,upper_smb,4.9,100.0,4.9,4.9,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1026 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (450) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Healthcare) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00066-2c1d028dfd,L00066,Marcus Hunt,Venture Studio,35,Finance,Webinar attendee,2024-01-08,Webinar attendee,1027,historical,2,0.5,4,1,10,small_business,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1027 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (35) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Finance) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00067-2ccefde313,L00067,Natalie Stone,Fashion E-commerce,110,Retail,Content download,2024-01-07,Content download,1028,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1028 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (110) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Retail) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00068-fb848a3b92,L00068,Oscar Rivera,Warehouse Automation,300,Logistics,Referral,2024-01-06,Referral,1029,historical,4,0.5,8,1,8,upper_smb,5.9,100.0,5.9,5.9,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1029 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (300) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Logistics) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.90/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00069-e8229b213f,L00069,Penny Walsh,Mental Health Platform,75,HealthTech,Inbound demo request,2024-01-05,Inbound demo request,1030,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1030 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (75) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (HealthTech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,9,"Hi Penny Walsh, We connected previously, and I wanted to check whether this is still relevant. Would you be interested in exploring whether Lead Intelligence Demo is useful for your team at Mental Health Platform? This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Thanks, Your Name",template,,draft_requires_human_approval
+R00070-7aa13f4ecd,L00070,Quinton Price,Database Software,250,Software,LinkedIn outreach,2024-01-04,LinkedIn outreach,1031,historical,3,0.5,6,1,8,upper_smb,4.9,100.0,4.9,4.9,rejected,LOW,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1031 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (250) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Software) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00071-31125860a4,L00071,Ruby Chen,Sustainable Fashion,85,Retail,Sales call,2024-01-03,Sales call,1032,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1032 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (85) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Retail) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00072-d261c856e2,L00072,Silas Brown,Financial Advisory,140,Finance,Webinar attendee,2024-01-02,Webinar attendee,1033,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1033 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (140) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Finance) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00073-ea36d91d82,L00073,Tara Gonzalez,Nutrition Tech,50,HealthTech,Content download,2024-01-01,Content download,1034,historical,2,0.5,4,1,10,small_business,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1034 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (50) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (HealthTech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00074-dda514d753,L00074,Ulysses Morgan,Autonomous Vehicles,600,Automotive,Referral,2023-12-31,Referral,1035,historical,4,0.5,8,1,4,midmarket,5.1,100.0,5.1,5.1,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1035 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (600) fits assumed midmarket segment: 4/10; 20% weight contributes +0.80 points
+  - Industry (Automotive) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.10/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00075-17e70821fa,L00075,Veronica Adams,Commercial Cleaning,180,Business Services,Inbound demo request,2023-12-30,Inbound demo request,1036,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1036 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (180) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Business Services) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,10,"Hi Veronica Adams, We connected previously, and I wanted to check whether this is still relevant. I wanted to share how Lead Intelligence Demo might be relevant to your team at Commercial Cleaning. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Best, Your Name",template,,draft_requires_human_approval
+R00076-5b1758c033,L00076,Walter Buchanan,Construction Management,320,Construction,LinkedIn outreach,2023-12-29,LinkedIn outreach,1037,historical,3,0.5,6,1,8,upper_smb,4.9,100.0,4.9,4.9,rejected,LOW,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1037 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (320) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Construction) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00077-7337cb4414,L00077,Ximena Flores,Gaming Studio,95,Entertainment,Sales call,2023-12-28,Sales call,1038,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1038 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (95) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Entertainment) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00078-b8ae066f3c,L00078,Yolanda Martinez,Customer Support Platform,110,SaaS,Webinar attendee,2023-12-27,Webinar attendee,1039,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1039 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (110) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (SaaS) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00079-378cf92bfd,L00079,Zachary Coleman,Landscaping Services,42,Services,Content download,2023-12-26,Content download,1040,historical,2,0.5,4,1,10,small_business,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1040 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (42) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Services) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00080-3df8e29a49,L00080,Audrey Powell,Dental Practice Management,150,Healthcare,Referral,2023-12-25,Referral,1041,historical,4,0.5,8,1,10,smb,6.3,100.0,6.3,6.3,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1041 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (150) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Healthcare) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00081-fe430725ab,L00081,Bryson Hart,Climate Analytics,70,Climate Tech,Inbound demo request,2023-12-24,Inbound demo request,1042,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1042 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (70) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Climate Tech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,11,"Hi Bryson Hart, We connected previously, and I wanted to check whether this is still relevant. I am reaching out to introduce Lead Intelligence Demo to your team at Climate Analytics. This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Regards, Your Name",template,,draft_requires_human_approval
+R00082-b8667bd554,L00082,Cecilia Santos,Freight Forwarding,400,Logistics,LinkedIn outreach,2023-12-23,LinkedIn outreach,1043,historical,3,0.5,6,1,8,upper_smb,4.9,100.0,4.9,4.9,rejected,LOW,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1043 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (400) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Logistics) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00083-5ae623ca72,L00083,Daisy Newton,Wedding Planning Tech,38,Events,Sales call,2023-12-22,Sales call,1044,historical,3,0.5,6,1,10,small_business,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1044 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (38) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Events) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00084-9565bd8102,L00084,Ezra Fox,Veterinary Practice,65,Healthcare,Webinar attendee,2023-12-21,Webinar attendee,1045,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1045 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (65) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Healthcare) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00085-8ddccb6eed,L00085,Finn O'Brien,Craft Beverage,85,Consumer,Content download,2023-12-20,Content download,1046,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1046 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (85) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Consumer) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00086-7ec4005779,L00086,Gemma Hart,Public Relations Firm,75,Marketing,Referral,2023-12-19,Referral,1047,historical,4,0.5,8,1,10,smb,6.3,100.0,6.3,6.3,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1047 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (75) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Marketing) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00087-6f30adef38,L00087,Harper Knight,Retail Inventory,140,Retail,Inbound demo request,2023-12-18,Inbound demo request,1048,historical,5,0.5,10,1,10,smb,7.3,100.0,7.3,7.3,qualified,HIGH,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1048 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (140) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Retail) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: historical_interest_not_current_intent
+  - Total: 7.30/10, priority HIGH (applicable threshold 7/10)
+  - Decision: QUALIFIED — Meets historical re-engagement threshold 7/10; historic interest only, current intent unverified
+  - Recommended action: prepare_reengagement_draft_for_human_approval",prepare_reengagement_draft_for_human_approval,high,age_group_threshold_met; historical_interaction,historical_interest_not_current_intent,,12,"Hi Harper Knight, We connected previously, and I wanted to check whether this is still relevant. Would you be interested in exploring whether Lead Intelligence Demo is useful for your team at Retail Inventory? This sample tool helps sales teams review lead information and prepare outreach drafts. Would you be open to a brief conversation to see whether this could be relevant to your team?
+
+Thanks, Your Name",template,,draft_requires_human_approval
+R00088-b859b7fc05,L00088,Iris Monroe,Corporate Training,110,EdTech,LinkedIn outreach,2023-12-17,LinkedIn outreach,1049,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1049 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (110) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (EdTech) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00089-7d5896400a,L00089,Julian Parks,Hotel Management,250,Hospitality,Sales call,2023-12-16,Sales call,1050,historical,3,0.5,6,1,8,upper_smb,4.9,100.0,4.9,4.9,rejected,LOW,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1050 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (250) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Hospitality) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00090-4af41efa33,L00090,Kevin Grant,Knowledge Management,125,Software,Webinar attendee,2023-12-15,Webinar attendee,1051,historical,2,0.5,4,1,10,smb,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1051 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (125) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Software) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00091-ec122d0d4b,L00091,Louisa Blake,Interior Design Services,28,Services,Content download,2023-12-14,Content download,1052,historical,2,0.5,4,1,10,small_business,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1052 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (28) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Services) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00092-c08a0e679b,L00092,Marcus Stewart,Cyber Insurance,220,Insurance,Referral,2023-12-13,Referral,1053,historical,4,0.5,8,1,8,upper_smb,5.9,100.0,5.9,5.9,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1053 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (220) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Insurance) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.90/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00093-cf6a25c5d4,L00093,Natasha Volkov,Import Export Trading,350,Trade,Inbound demo request,2023-12-12,Inbound demo request,1054,historical,5,0.5,10,1,8,upper_smb,6.9,100.0,6.9,6.9,review,MEDIUM,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1054 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (350) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Trade) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.90/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00094-7438a46440,L00094,Oliver Thorne,Museum Management,65,Cultural,LinkedIn outreach,2023-12-11,LinkedIn outreach,1055,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1055 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (65) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Cultural) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00095-9fe0f241d6,L00095,Priya Patel,Network Security,180,Cybersecurity,Sales call,2023-12-10,Sales call,1056,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (Sales call) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1056 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (180) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Cybersecurity) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00096-fdf5367a84,L00096,Quinn Murphy,Volunteer Management,40,NonProfit,Webinar attendee,2023-12-09,Webinar attendee,1057,historical,2,0.5,4,1,10,small_business,4.3,100.0,4.3,4.3,rejected,LOW,"Reasoning:
+  - Lead source (Webinar attendee) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1057 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (40) fits assumed small_business segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (NonProfit) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 4.30/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00097-1ecd3aae29,L00097,Raymond Grant,Logistics Tracking,300,Logistics,Content download,2023-12-08,Content download,1058,historical,2,0.5,4,1,8,upper_smb,3.9,100.0,3.9,3.9,rejected,LOW,"Reasoning:
+  - Lead source (Content download) scores 4/10; 50% weight contributes +2.00 points
+  - Last interaction 1058 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (300) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Logistics) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 3.90/10, priority LOW (applicable threshold 7/10)
+  - Decision: REJECTED — Score below configured low-priority cutoff 5/10
+  - Recommended action: exclude_from_outreach",exclude_from_outreach,,below_rejection_floor; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00098-da13a883fc,L00098,Sophie Lawrence,Laboratory Information,170,Healthcare,Referral,2023-12-07,Referral,1059,historical,4,0.5,8,1,10,smb,6.3,100.0,6.3,6.3,review,MEDIUM,"Reasoning:
+  - Lead source (Referral) scores 8/10; 50% weight contributes +4.00 points
+  - Last interaction 1059 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (170) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Healthcare) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00099-6d6749ee96,L00099,Tobias Wright,Vehicle Tracking,220,Automotive,Inbound demo request,2023-12-06,Inbound demo request,1060,historical,5,0.5,10,1,8,upper_smb,6.9,100.0,6.9,6.9,review,MEDIUM,"Reasoning:
+  - Lead source (Inbound demo request) scores 10/10; 50% weight contributes +5.00 points
+  - Last interaction 1060 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (220) fits assumed upper_smb segment: 8/10; 20% weight contributes +1.60 points
+  - Industry (Automotive) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 6.90/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach
+R00100-8a76fda5d5,L00100,Uriel Reyes,Waste Reduction,95,Environmental,LinkedIn outreach,2023-12-05,LinkedIn outreach,1061,historical,3,0.5,6,1,10,smb,5.3,100.0,5.3,5.3,review,MEDIUM,"Reasoning:
+  - Lead source (LinkedIn outreach) scores 6/10; 50% weight contributes +3.00 points
+  - Last interaction 1061 days ago (historical): 1/10; 30% weight contributes +0.30 points
+  - Company size (95) fits assumed smb segment: 10/10; 20% weight contributes +2.00 points
+  - Industry (Environmental) is informational; +0 points
+  - Historical interaction: prior interest is not proof of current intent; any re-engagement draft requires human approval
+  - Flags: stale_interaction
+  - Total: 5.30/10, priority MEDIUM (applicable threshold 7/10)
+  - Decision: REVIEW — Score below applicable threshold 7/10 but not low enough to reject
+  - Recommended action: manual_historical_review",manual_historical_review,medium,requires_manual_review; historical_interaction,stale_interaction,,,,,,not_eligible_for_outreach

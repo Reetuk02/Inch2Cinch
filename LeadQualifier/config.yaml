@@ -1,0 +1,131 @@
+{
+  "rubric": {
+    "source_weight": 0.5,
+    "recency_weight": 0.3,
+    "source_scores": {
+      "Inbound demo request": 5,
+      "Referral": 4,
+      "Sales call": 3,
+      "LinkedIn outreach": 3,
+      "Webinar attendee": 2,
+      "Content download": 2
+    },
+    "source_aliases": {
+      "Webinar": "Webinar attendee",
+      "LinkedIn": "LinkedIn outreach"
+    },
+    "missing_scoring_policy": "review",
+    "both_names_missing_policy": "review",
+    "invalid_company_size_review": true,
+    "exclusions": {
+      "unsupported_industries": {
+        "enabled": false,
+        "values": []
+      },
+      "minimum_company_size": {
+        "enabled": false,
+        "value": null
+      },
+      "maximum_company_size": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "qualification_threshold_10": 7.0,
+    "review_floor_10": 5.0,
+    "review_margin_10": 0.0,
+    "max_qualification_age_days": 240,
+    "recency_day_bands": [
+      {
+        "max_days": 30,
+        "score_10": 10,
+        "category": "very_recent"
+      },
+      {
+        "max_days": 90,
+        "score_10": 8,
+        "category": "recent"
+      },
+      {
+        "max_days": 180,
+        "score_10": 6,
+        "category": "moderately_recent"
+      },
+      {
+        "max_days": 240,
+        "score_10": 4,
+        "category": "less_recent"
+      },
+      {
+        "max_days": 365,
+        "score_10": 3,
+        "category": "old"
+      },
+      {
+        "max_days": 730,
+        "score_10": 2,
+        "category": "older"
+      },
+      {
+        "max_days": 1095,
+        "score_10": 1,
+        "category": "historical"
+      },
+      {
+        "max_days": null,
+        "score_10": 0,
+        "category": "very_old"
+      }
+    ],
+    "age_action_thresholds_10": {
+      "old": 7.5,
+      "older": 7.5,
+      "historical": 7.0,
+      "very_old": 7.0
+    },
+    "allow_historical_reengagement_qualification": true,
+    "historical_outreach_requires_human_approval": true,
+    "company_size_weight": 0.2,
+    "company_size_bands": [
+      {
+        "max_employees": 10,
+        "score_10": 2,
+        "category": "micro"
+      },
+      {
+        "max_employees": 50,
+        "score_10": 10,
+        "category": "small_business"
+      },
+      {
+        "max_employees": 200,
+        "score_10": 10,
+        "category": "smb"
+      },
+      {
+        "max_employees": 500,
+        "score_10": 8,
+        "category": "upper_smb"
+      },
+      {
+        "max_employees": 5000,
+        "score_10": 4,
+        "category": "midmarket"
+      },
+      {
+        "max_employees": null,
+        "score_10": 2,
+        "category": "enterprise"
+      }
+    ],
+    "missing_company_size_review": true
+  },
+  "llm": {
+    "batch_size": 5,
+    "timeout_seconds": 30,
+    "max_attempts": 3,
+    "backoff_seconds": 1,
+    "max_response_tokens": 2600,
+    "inter_batch_delay_seconds": 1
+  }
+}

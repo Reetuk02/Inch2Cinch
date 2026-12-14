@@ -1,0 +1,8 @@
+Hi ${name},
+
+I'm reaching out to ${company} in the ${industry} sector to introduce ${product_name}. ${value_proposition}
+
+${call_to_action}
+
+Best,
+${sender_name}
